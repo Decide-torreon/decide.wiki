@@ -1,5 +1,5 @@
 # Nombre del proyecto: decide-part-torreon-1
-* grupo 1
+* Grupo 1
 * Curso escolar: 2021/2022
 * Asignatura: Evolución y gestión de la configuración
 
