@@ -8,4 +8,4 @@
 
 # Enlaces de interés:
 * [Repositorio de código](https://github.com/Decide-torreon/decide)
-* [sistema desplegado](https://decide-torreon.herokuapp.com/)
+* [Sistema desplegado](https://decide-torreon.herokuapp.com/)
