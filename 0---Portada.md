@@ -8,7 +8,7 @@
   <thead>
     <tr>
       <th>Miembro del equipo</th>
-      <th>Horas</th>
+      <th>Esfuerzo</th>
     </tr>
   </thead>
      <tr> 
