@@ -3,7 +3,7 @@
 * Curso escolar: 2021/2022
 * Asignatura: Evolución y gestión de la configuración
 
-Miembros del equipo: escala de 1 al 10 con el esfuerzo hecho en el proyecto
+# Miembros del equipo: escala de 1 al 10 con el esfuerzo hecho en el proyecto
 
 
 # Enlaces de interés:
