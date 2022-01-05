@@ -12,23 +12,23 @@
     </tr>
   </thead>
      <tr> 
-       <td>Moreno Vázquez, Enrique</td>
+       <td><a href="https://github.com/enrmorvaz">Moreno Vázquez, Enrique</a></td>
        <td>10</td>
      </tr>
      <tr> 
-       <td>Muñoz Cifuentes, Pedro Jesús</td>
+       <td><a href="https://github.com/pedmuncif">Muñoz Cifuentes, Pedro Jesús</a></td>
        <td>10</td>
      </tr>
      <tr> 
-       <td>Quindos de la riva, Pablo</td>
+       <td><a href="https://github.com/pabquide">Quindos de la riva, Pablo</a></td>
        <td>0</td>
      </tr>
      <tr> 
-       <td>Regadera Mejías, José Francisco</td>
+       <td><a href="https://github.com/josregmej">Regadera Mejías, José Francisco</a></td>
        <td>10</td>
      </tr>
      <tr> 
-       <td>Rojas Romero, José Joaquín</td>
+       <td><a href="https://github.com/josrojrom1">Rojas Romero, José Joaquín</a></td>
        <td>10</td>
      </tr>     
 </table>
